@@ -78,7 +78,7 @@ I am a final-year PhD researcher at <a href="https://www.icrar.org/" target="_bl
 
 <br><br>
 
-<em>Explore the key results of my lead-author papers on my <a href="./publications.html">Publications</a> page, or see my full bibliography on <a href="https://ui.adsabs.harvard.edu/search/q=author%3A%22Chandro-Gomez%2C%20Angel%22" target="_blank" rel="noopener noreferrer">NASA ADS</a>.</em>
+<em>Explore the key results of my lead-author papers on my <a href="./publications.html">Research & Publications</a> page, or see my full bibliography on <a href="https://ui.adsabs.harvard.edu/search/q=author%3A%22Chandro-Gomez%2C%20Angel%22" target="_blank" rel="noopener noreferrer">NASA ADS</a>.</em>
 
 </div>
 
