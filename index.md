@@ -18,7 +18,7 @@ layout: default
 
 <nav style="display: flex; justify-content: flex-end; gap: 20px; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 1px solid #eaecef; font-size: 0.95em;">
   <a href="./" style="font-weight: 600; text-decoration: none; color: #0366d6;">Home</a>
-  <a href="./publications.html" style="text-decoration: none; color: #555;">Publications &amp; Research</a>
+  <a href="./publications.html" style="text-decoration: none; color: #555;">Research &amp; Publications</a>
 </nav>
 
 <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; margin-bottom: 25px;">
