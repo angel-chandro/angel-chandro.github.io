@@ -1,6 +1,5 @@
 ---
 layout: default
-title: Research & Publications | Ángel Chandro-Gómez
 ---
 
 <script type="text/javascript" async
