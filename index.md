@@ -42,7 +42,7 @@ layout: default
 ### Research Overview
 
 <div style="text-align: justify; text-justify: inter-word; -webkit-hyphens: auto; -ms-hyphens: auto; hyphens: auto;">
-I am a final-year PhD researcher at ICRAR/UWA investigating the emergence and evolution of massive quenched galaxies at high redshift (z≥2) using theoretical galaxy formation models. My work connects numerical predictions of this early galaxy population from hydrodynamical suites like <strong>COLIBRE</strong> and semi-analytic models like <strong>SHARK</strong> with observational insights from the <strong>James Webb Space Telescope (JWST)</strong> and other major observing facilities, focusing on population demographics, quenching mechanisms such as AGN feedback and the role of environment. I have expertise in running cosmological simulations, numerical tools that find and track dark matter halos within them, and semi-analytic models.
+I am a final-year PhD researcher at <a href="https://www.icrar.org/" target="_blank" rel="noopener noreferrer">ICRAR</a>/UWA investigating the emergence and evolution of massive quenched galaxies at high redshift (z ≥ 2) using theoretical galaxy formation models. My work connects numerical predictions of this early galaxy population from hydrodynamical suites like <a href="https://colibre.strw.leidenuniv.nl/" target="_blank" rel="noopener noreferrer"><strong>COLIBRE</strong></a> and semi-analytic models like <a href="https://shark-sam.readthedocs.io/en/latest/" target="_blank" rel="noopener noreferrer"><strong>SHARK</strong></a> with observational insights from the <strong>James Webb Space Telescope (JWST)</strong> and other major observing facilities, focusing on population demographics, quenching mechanisms such as AGN feedback and the role of environment. I have expertise in running cosmological simulations, numerical tools that find and track dark matter halos within them, and semi-analytic models.
 </div>
 
 <br>
@@ -73,7 +73,7 @@ I am a final-year PhD researcher at ICRAR/UWA investigating the emergence and ev
 
 <br><br>
 
-<em>For a full publication list including co-authored papers, please see my <a href="https://ui.adsabs.harvard.edu/search/q=author%3A%22Chandro-Gomez%2C%20Angel%22" target="_blank">NASA ADS Bibliography</a>.</em>
+<em>Explore the key results of my lead-author papers on my <a href="./publications.html">Publications</a> page, or see my full bibliography on <a href="https://ui.adsabs.harvard.edu/search/q=author%3A%22Chandro-Gomez%2C%20Angel%22" target="_blank" rel="noopener noreferrer">NASA ADS</a>.</em>
 
 </div>
 
